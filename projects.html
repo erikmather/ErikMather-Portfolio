@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects & Credentials | Erik Mather</title>
+<meta name="description" content="BLS certification, infectious disease report, persuasive speech, and nutrition video by Erik Mather.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">Erik Mather</a>
+    <nav class="site-nav" aria-label="Main">
+      <ul><li><a href="index.html">Home</a></li><li><a href="resume.html">Resume</a></li><li><a href="cover-letter.html">Cover Letter</a></li><li><a href="achievements.html">Achievements & Service</a></li><li><a href="philosophy.html">Philosophy</a></li><li><a href="bibliography.html">Bibliography</a></li><li><a href="projects.html" aria-current="page">Projects & Credentials</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap">
+  <h1>Projects &amp; Credentials</h1>
+  <p class="context"><strong>What this shows:</strong> Credentials and coursework that show my clinical readiness, research skills, and ability to explain health topics to a general audience.</p>
+
+  <section class="artifact" id="bls" aria-labelledby="bls-h">
+    <div>
+      <h2 id="bls-h">Basic Life Support (BLS) certification</h2>
+      <p>American Heart Association BLS Provider card covering CPR and AED use. Issued June 11, 2026 and valid through June 2028.</p>
+      <p class="skills-shown">Shows: clinical readiness for emergencies. Identification numbers and the QR code are covered for privacy.</p>
+      <p><a href="docs/Erik_Mather_BLS_Certificate_Redacted.pdf">Open the certificate (PDF)</a></p>
+    </div>
+    <div><img src="assets/bls-certificate-redacted.png" alt="American Heart Association Basic Life Support provider certificate for Erik Mather, issued June 11, 2026, with identification codes covered by black boxes."></div>
+  </section>
+
+  <section class="artifact" id="report" aria-labelledby="report-h">
+    <div>
+      <h2 id="report-h">Infectious disease report: malaria</h2>
+      <p>A research report on malaria covering its history, cause, symptoms, transmission, treatment, prognosis, and prevention. I wrote it in October 2023 for an Emerging Health Professionals course in high school.</p>
+      <p class="skills-shown">Shows: researching from CDC and Mayo Clinic sources, organizing a clinical topic the way medical references do, and citing sources.</p>
+      <p><a href="docs/Infectious_Disease_Report.pdf">Read the report (PDF)</a></p>
+    </div>
+    <div><img src="assets/report-page1.png" alt="Title page of the report Emerging Health Professionals Infectious Disease Report by Erik A. Mather, Lehigh Career Technological Institute, October 11, 2023."></div>
+  </section>
+
+  <section class="artifact" id="speech" aria-labelledby="speech-h">
+    <div>
+      <h2 id="speech-h">Persuasive speech: the problem with fad diets</h2>
+      <p>A persuasive speech arguing that popular diets such as keto trade long-term health for short-term results. I wrote it in fall 2025.</p>
+      <p class="skills-shown">Shows: building an argument from health sources (CDC, Cleveland Clinic, University of Georgia, Reid Health) and speaking to a general audience.</p>
+      <p><a href="docs/Fad_Diet_Speech.pdf">Read the speech (PDF)</a></p>
+    </div>
+    <div><img src="assets/speech-page1.png" alt="First page of the persuasive speech on fad diets, opening with a statistic from the CDC about adults trying to lose weight."></div>
+  </section>
+
+  <section class="artifact" id="video" aria-labelledby="video-h">
+    <div>
+      <h2 id="video-h">Nutrition project: sodium intake</h2>
+      <p>A video final project for a nutrition course on sodium intake. About 10 minutes.</p>
+      <p><strong>My role:</strong> Researched and instructed on multiple ways to flavor food without additional sodium. Includes live demonstration as well.</p>
+      <p class="skills-shown">Shows: explaining a health topic clearly on video and collaborating with classmates.</p>
+      <p><a href="https://youtu.be/bydVt0gbwP0">Watch on YouTube</a> if the player does not load.</p>
+      <p>A transcript is available on request at <a href="mailto:erikmather1@gmail.com">erikmather1@gmail.com</a>.</p>
+    </div>
+    <div class="video-frame" id="video-frame">
+      <iframe id="yt" title="Nutrition final project on sodium intake (video)"
+        src="https://www.youtube.com/embed/bydVt0gbwP0" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </section>
+</div>
+<script>
+  // Shows a plain message instead of a broken player until a real YouTube ID is added above.
+  (function () {
+    var f = document.getElementById('yt');
+    if (f && f.src.indexOf('REPLACE_WITH_VIDEO_ID') !== -1) {
+      f.parentNode.innerHTML = '<div class="video-placeholder"><p>Video coming soon.</p></div>';
+    }
+  })();
+</script>
+
+</main>
+<footer>
+  <div class="wrap">
+    <p>Contact: <a href="mailto:erikmather1@gmail.com">erikmather1@gmail.com</a></p>
+    <p>Patient stories on this site are shared without names or identifying details.</p>
+    <p>&copy; 2026 Erik Mather. Site text, documents, and photographs are my own unless credited.</p>
+  </div>
+</footer>
+</body>
+</html>
