@@ -7,5 +7,5 @@ ERIK MATHER PORTFOLIO - HOW TO PUBLISH (GitHub Pages, free)
 5. Open that link in an incognito window and click every page and file before submitting in Canvas.
 
 BEFORE YOU PUBLISH (replace placeholders)
-- To replace your resume or cover letter later, swap docs/Erik_Mather_Resume.pdf and assets/resume.png (same file names).
+- To replace your resume or cover letter later, swap docs/Erik_Mather_Resume.pdf and docs/Erik_Mather_Resume.docx (same file names).
 - Infectious disease report and speech PDFs in /docs: replace with your corrected versions (keep the same file names).
